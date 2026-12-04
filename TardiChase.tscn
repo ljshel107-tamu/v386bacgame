@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://pcms42wc5rv1"]
+
+[ext_resource type="Script" uid="uid://be0bs3xx4s6ek" path="res://scrolling_background.gd" id="1_52vxf"]
+[ext_resource type="Script" uid="uid://cd3fo1yw08x3m" path="res://tardi_chase.gd" id="1_c7p2w"]
+[ext_resource type="Texture2D" uid="uid://bry0gipnva4nh" path="res://Assets/Characters/GreenBacteria.png" id="1_lngno"]
+
+[node name="QTEChase" type="Node2D" unique_id=216859790]
+script = ExtResource("1_c7p2w")
+
+[node name="ScrollingBackground" type="Sprite2D" parent="." unique_id=1172135854]
+script = ExtResource("1_52vxf")
+
+[node name="Waterbear" type="Node2D" parent="." unique_id=1695261309]
+
+[node name="Tracks" type="Node2D" parent="." unique_id=1366275456]
+
+[node name="Boundaries" type="Node2D" parent="." unique_id=1786740456]
+
+[node name="Players" type="Node2D" parent="." unique_id=210556905]
+
+[node name="player" type="Sprite2D" parent="Players" unique_id=421625860]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_lngno")

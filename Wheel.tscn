@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dex5pswkpwwah"]
+
+[ext_resource type="Script" uid="uid://c0c637oibv1qh" path="res://wheel.gd" id="1_5it63"]
+[ext_resource type="Texture2D" uid="uid://b6tyxx1cpbf88" path="res://Assets/Buttons/SpinnyWheel.png" id="1_h6t4i"]
+
+[node name="Wheel" type="Node2D" unique_id=495266721]
+script = ExtResource("1_5it63")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=896784524]
+scale = Vector2(0.1, 0.097)
+texture = ExtResource("1_h6t4i")

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://yyhet7qmngmc"]
+
+[ext_resource type="Script" uid="uid://bgj0plxixnkgp" path="res://qte_prompt.gd" id="1_flhpv"]
+
+[node name="QTEPrompt" type="Node2D" unique_id=1877968916]
+script = ExtResource("1_flhpv")
+
+[node name="ButtonSlots" type="Node2D" parent="." unique_id=80178076]

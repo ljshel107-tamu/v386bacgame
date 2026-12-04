@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://nev53w3j4moj"]
+
+[ext_resource type="Texture2D" uid="uid://cotyu3lrj4wl8" path="res://Assets/Characters/BlueBacteria.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://1p0gasp1l8f" path="res://player.gd" id="1_onrkg"]
+
+[node name="Player" type="CharacterBody2D" unique_id=2093275595]
+script = ExtResource("1_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1934343705]
+position = Vector2(0, -25)
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1334958431]
+polygon = PackedVector2Array(-1, 142, 50, 125, 78, 90, 88, 54, 82, 16, 10, -134, -10, -134, -84, 17, -88, 56, -77, 92, -46, 127)
+
+[node name="Label" type="Label" parent="." unique_id=1666746476]
+offset_right = 40.0
+offset_bottom = 23.0
